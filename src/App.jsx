@@ -1,6 +1,7 @@
 import Header from './components/Header.jsx'
 import Gallery from './components/Gallery.jsx'
 import ProductInfo from './components/ProductInfo.jsx'
+import Specs from './components/Specs.jsx'
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
           <Gallery />
           <ProductInfo />
         </div>
+        <Specs />
       </main>
     </div>
   )
